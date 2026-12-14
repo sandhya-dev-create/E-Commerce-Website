@@ -9,6 +9,8 @@ import { Routes, Route } from "react-router-dom";
 import TrendingNow from './components/TrendingNow/TrendingNow'
 import FlashDeals from './FlashDeals/FlashDeals'
 import Recommended from './components/Recommended/Recommended'
+import Subscribe from './components/Subscribe/Subscribe'
+import Footer from './components/Footer/Footer'
 
 function Home(){
    return (
@@ -19,6 +21,8 @@ function Home(){
       <TrendingNow/>
       <FlashDeals/>
       <Recommended/>
+      <Subscribe/>
+      <Footer/>
     </>
   );
 }
